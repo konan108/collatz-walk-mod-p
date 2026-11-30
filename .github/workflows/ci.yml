@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hygiene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Identity, mail addresses, tags
+        run: bash scripts/check_identity.sh
+      - name: No sorry, admit, native_decide, axiom
+        run: bash scripts/check_forbidden.sh
+      - name: Census consistency checks
+        run: python3 research/walk_mod_p/check_census.py
+
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: research/walk_mod_p/lean
+      - name: Axiom report
+        run: |
+          set -o pipefail
+          cd research/walk_mod_p/lean
+          lake env lean AxiomReport.lean | tee "$GITHUB_WORKSPACE/axioms_ci.txt"
+          cd "$GITHUB_WORKSPACE"
+          bash scripts/check_axioms.sh axioms_ci.txt
+      - name: Keep axiom report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: axiom-report-${{ github.sha }}
+          path: axioms_ci.txt

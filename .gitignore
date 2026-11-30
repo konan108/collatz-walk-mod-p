@@ -1,0 +1,22 @@
+# Lean/Lake build output and Mathlib checkout
+.lake/
+build/
+lake-packages/
+
+# local outputs and archive
+*.txt
+!requirements.txt
+!verification/*.txt
+archiv/
+out/
+
+# compiled census binaries
+walkcensus
+*.o
+
+# editor/OS
+.vscode/
+*.swp
+Thumbs.db
+desktop.ini
+__pycache__/
