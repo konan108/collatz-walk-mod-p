@@ -15,6 +15,8 @@ that the "almost all primes" statements do not control.
 | Path | Content |
 |---|---|
 | `research/FORSCHUNGSAUFTRAG_WALK_MOD_P.md` | research brief: conjecture, related work, work packages (German) |
+| `research/PRUEFAUFTRAG_WALK_V1.md` | review brief for independent verification of the walk paper (German) |
+| `research/walk_mod_p/pruef_walk_v1.py` | numerical cross-check of Lemmas 1–3, Proposition 4, inequality (1), fixed-weight bound; output in `verification/walk_pruef_vorabmessung.txt` |
 | `research/WALK_MOD_P_ERGEBNIS.md` | results with quantifiers and written proofs (German) |
 | `research/walk_mod_p/` | census programs (`census_fast.cpp`, Python checks), exploratory scripts |
 | `research/walk_mod_p/lean/` | Lean 4 package `WalkModP`; depends on CollatzLean (rStation 245, commit `e347290`) |

@@ -1,0 +1,70 @@
+
+== P1  Lemma 1 und Spaltenformel (exakt, Matrix im chi-Basissystem) ==
+[PASS] Lemma 1: U0 U1 = U1 U0 T_{1/4} (max Abweichung 0.00e+00)
+[PASS] Spaltenformel fuer P chi_xi (max Abweichung 1.26e-14)
+
+== P2  Lemma 2: P^2-Eintraege gegen die Schranken, Zeilen-/Spaltensummen von Q ==
+[PASS] Lemma 2: |P^2| <= Q eintragsweise (Gleichheit erwartet) (max A-B 4.44e-16)
+[PASS] Lemma 2: Spalten-/Zeilensummen von Q <= 1 (max 0.999971735781)
+[PASS] drei Zielfrequenzen paarweise verschieden (d teilerfremd zu 6, xi != 0) (Verletzungen 0)
+
+== P3  Lemma 3 (Escape) per Vollenumeration ==
+[PASS] Lemma 3 (alle Primzahlen 5 <= p < 1200, alle Starts, alle K-Folgen) (194 Primzahlen)
+[INFO] Primzahlen < 400, bei denen m-1 statt m Paare nicht mehr reichen: 0
+
+== P4a  Spalten-/Zeilensummen von Q^(m+1) gegen theta0 ==
+[PASS] Spaltensummen von Q^(m+1) <= theta0 (Primzahlen < 20000, 5 theta-Werte) (max Spaltensumme/theta0 = 0.983390, 2260 Primzahlen)
+[PASS] Zeilensummen von Q^(m+1) <= 1 (max 0.985760096769)
+[INFO] d < 3000 teilerfremd zu 6 (auch zusammengesetzt): max Spaltensumme/theta0 = 0.952777
+
+== P4b  ||P^b|H0|| gegen sqrt(theta0), b = 2(m+1) ==
+   p=    5 b= 6: max Norm = 0.764903, min Norm = 0.210136, sqrt(theta0)(th=.5) = 0.995185
+   p=    7 b= 6: max Norm = 0.721974, min Norm = 0.175836, sqrt(theta0)(th=.5) = 0.995185
+   p=   11 b= 6: max Norm = 0.644109, min Norm = 0.146195, sqrt(theta0)(th=.5) = 0.995185
+   p=   13 b= 6: max Norm = 0.704751, min Norm = 0.170148, sqrt(theta0)(th=.5) = 0.995185
+   p=   17 b= 8: max Norm = 0.554566, min Norm = 0.101084, sqrt(theta0)(th=.5) = 0.995185
+   p=   31 b= 8: max Norm = 0.644456, min Norm = 0.109308, sqrt(theta0)(th=.5) = 0.995185
+   p=   61 b= 8: max Norm = 0.607905, min Norm = 0.131287, sqrt(theta0)(th=.5) = 0.995185
+   p=  127 b=10: max Norm = 0.601323, min Norm = 0.091661, sqrt(theta0)(th=.5) = 0.995185
+   p=  257 b=12: max Norm = 0.538227, min Norm = 0.041177, sqrt(theta0)(th=.5) = 0.995185
+   p=  521 b=12: max Norm = 0.506635, min Norm = 0.065044, sqrt(theta0)(th=.5) = 0.995185
+   p= 1009 b=12: max Norm = 0.553691, min Norm = 0.086521, sqrt(theta0)(th=.5) = 0.995185
+   p= 2003 b=14: max Norm = 0.493787, min Norm = 0.057510, sqrt(theta0)(th=.5) = 0.995185
+   p= 2699 b=14: max Norm = 0.513996, min Norm = 0.092248, sqrt(theta0)(th=.5) = 0.995185
+   p= 4993 b=16: max Norm = 0.448871, min Norm = 0.051211, sqrt(theta0)(th=.5) = 0.995185
+   p= 8609 b=16: max Norm = 0.477655, min Norm = 0.076215, sqrt(theta0)(th=.5) = 0.995185
+[PASS] ||P^b|H0|| <= sqrt(theta0) fuer alle getesteten p, theta, t (max Norm/Schranke 0.766229)
+
+== P5  Injektivitaet von beta bei festem Gewicht, E beta, Fair-Start ==
+[PASS] beta injektiv bei festem Gewicht (n <= 16) und Rekursion beta(bw)=2beta(w)+b 3^|w|
+[PASS] E beta_n = n 2^n / 4 bei gamma = 1/2 (exakt, n <= 16)
+   p=    31: zugelassene Masse 1.0000, p*max mu =     3.88, durch (ln p)^2 = 0.329
+   p=    61: zugelassene Masse 1.0000, p*max mu =     3.81, durch (ln p)^2 = 0.226
+   p=   127: zugelassene Masse 1.0000, p*max mu =     5.95, durch (ln p)^2 = 0.254
+   p=   251: zugelassene Masse 1.0000, p*max mu =     5.88, durch (ln p)^2 = 0.193
+   p=   509: zugelassene Masse 0.9961, p*max mu =     5.99, durch (ln p)^2 = 0.154
+   p=  1021: zugelassene Masse 0.9961, p*max mu =     6.01, durch (ln p)^2 = 0.125
+   p=  2039: zugelassene Masse 0.9961, p*max mu =    10.00, durch (ln p)^2 = 0.172
+   p=  4093: zugelassene Masse 0.9927, p*max mu =     8.05, durch (ln p)^2 = 0.116
+   p=  8191: zugelassene Masse 0.9937, p*max mu =    12.08, durch (ln p)^2 = 0.149
+   p= 16381: zugelassene Masse 0.9929, p*max mu =    12.08, durch (ln p)^2 = 0.128
+   p= 32749: zugelassene Masse 0.9916, p*max mu =    14.11, durch (ln p)^2 = 0.131
+[PASS] Fair Start: zugelassene Masse >= 1-eta
+[PASS] Fair Start: p*max mu = O((log p)^2) (Quotient beschraenkt, keine Zunahme)
+
+== P6  Untere Schranke und Schwellen ==
+   Wurzeln von 2H = D: 0.110028 und 0.829982
+[PASS] Zahlenwerte 0.1101 < gamma < 0.8299 liegen innerhalb von {2H > D} (Wurzeln 0.110028, 0.829982)
+   Untere Schranke: keine numerische Pruefung noetig (reine Zaehlung); siehe Prueffrage P6.
+
+== P7  Ungleichung (1) des grossen Siebs fuer kleine P (exakt) ==
+   P=  30, n=10: LHS=4.071e-03, RHS=2.876e+00, Verhaeltnis 0.0014
+   P=  60, n=12: LHS=2.265e-03, RHS=3.612e+00, Verhaeltnis 0.0006
+   P= 100, n=14: LHS=1.679e-03, RHS=8.441e+00, Verhaeltnis 0.0002
+   P= 150, n=15: LHS=9.419e-03, RHS=4.124e+01, Verhaeltnis 0.0002
+[PASS] Ungleichung (1) (max LHS/RHS 0.0014)
+
+== P8  Festgewichts-Formel (Satz 3): exakter TV gegen die Schranke ==
+[PASS] TV(Law(X_n | S_n=k), U) <= sqrt(p-1) theta0^(floor(n/b)/2) / (2 b_k) (Bedingung ist fuer kleine n/b leer; nur Gueltigkeit, keine Schaerfe)
+
+GESAMT: ALLE PASS
