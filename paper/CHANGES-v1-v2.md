@@ -14,5 +14,6 @@ Grundlage: unabhängiger Prüfbericht `research/PRUEFBERICHT_WALK_V1_2026-12-01.
 | S3 (§7) | „Exact census“ → „complete binary64 census“. |
 | S3 (§8) | Unabhängigkeitsannahme von [7] genannt, [8] mit Band und Seiten; Grenze für Zyklusfolgerungen erläutert. |
 | S3 (Lemma 3) | Bemerkung: bei Schwelle d/16 ist der optimale Endindex m−2; Blocklänge 2(m+1) bleibt zulässig. |
+| Review v1 (rStation) und Papers 260, 263 | Einleitung, Abstract, §8, Referenzen [10], [11]: Satz 1 (Kontraktion) und Satz 3(a) als gleichzeitig zu 260 gekennzeichnet, Fenster von 3(a) durch 263 überboten; verbleibender eigener Beitrag (untere Schranke, Cutoff für fast alle Primzahlen beim unabhängigen Bit-Walk, Punktmasse- und Fair-Start-Zeiten, Satz 3(b) für Primzahlen) abgegrenzt. Satz 4 von 260 (Mittel über alle q) impliziert 3(b) nicht. |
 
 Nicht geändert: Prüfskript `pruef_walk_v1.py` (Testkriterien aus S3 zu §7: Gleichheit und exakte Eintragszahl auf dem Nichtnullblock, Kompositum-Quotient informativ). Das Skript bleibt im zitierten Commit 689bcd3 unverändert, damit Referenz [9] wahr bleibt; eine Verschärfung wäre ein eigener Schritt.
