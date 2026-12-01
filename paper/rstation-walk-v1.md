@@ -98,4 +98,4 @@ The problem was formulated and directed by konan108. The arguments, proofs, code
 
 [8] M. Hildebrand. A multiplicatively symmetrized version of the Chung–Diaconis–Graham random process. J. Theoret. Probab. (2022). https://doi.org/10.1007/s10959-021-01088-3 (arXiv:2007.09126)
 
-[9] Repository of this paper: https://github.com/konan108/collatz-walk-mod-p, commit given in the submission metadata.
+[9] Repository of this paper: https://github.com/konan108/collatz-walk-mod-p. The programs, the census data and the Lean sources are in commit 689bcd349d72884cf1522b2d3545406cf4488a04; later commits change only this manuscript and documentation.
