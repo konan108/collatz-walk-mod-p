@@ -5,7 +5,7 @@ work goes into new commits.
 
 | Paper | Version | Cited commit | Date |
 |---|---|---|---|
-| Mixing of the coupled affine Collatz walk modulo a prime (draft `paper/rstation-walk-v1.md`, not yet submitted) | 1 | (after submission) | |
+| rStation paper 262: Mixing and cutoff of the coupled affine Collatz walk modulo p (`paper/rstation-walk-v1.md`) | 1 | `17bfd41fdf803cc81d67b0151b2aed5d2331095d` (manuscript) and `689bcd349d72884cf1522b2d3545406cf4488a04` (programs, data, Lean; cited in reference [9]) | 2026-12-01 |
 
 Rules for this table: add a row only after the commit is on `main`; never change a hash; no
 annotated tags (lightweight tags are fine).
