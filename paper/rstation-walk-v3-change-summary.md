@@ -1,0 +1,8 @@
+Version 3 corrects an error and restructures the paper; the contribution is the same.
+
+1. Error corrected. Version 2 used the growth exponent D = max(1, gamma log2 3) for the maximum of beta on words with about gamma*n ones. The correct exponent is kappa(gamma) = 1 + gamma (log2 3 - 1), by the new Lemma 7 (max beta = 2^(n-k) (3^k - 2^k)), proved by an exchange argument and checked by exhaustive enumeration for n <= 20 (supplement script). Consequences: the range of Theorem 2 changes from (0.1101, 0.8299) to (0.1222, 0.7947); the hypothesis of Theorem 3(b) is replaced by the weaker, correct conditions (A) and (B), and its proof is rewritten in full.
+2. Theorem 2: the proof is now complete (bad-mass term, monotonicity of d(n), order of constants). The boundary case kappa = 2H is shown to fail for this method rather than being left open.
+3. Theorem 1(b) of version 2 (O((log p)^2) for all gamma) is restricted to gamma = 1/2, with a full proof; for other gamma the paper cites the better bound of paper 263.
+4. Proposition 4 and Lemma 3 are compared with paper 260 and no priority is claimed. Related work is rewritten, including Chung-Diaconis-Graham, Hildebrand, Eberhard-Varju and Breuillard-Varju, and the role of injectivity versus entropy of the Cantor-like measure is stated.
+5. Unverified numerical comparisons with papers 263 (window constants) are removed. Theorem 3(a) now carries a proof with an explicit sufficient condition on c.
+6. The manuscript is reorganized to the required structure, with numbered references in order of first citation, DOIs, and a reproducibility section with a supplement script.
